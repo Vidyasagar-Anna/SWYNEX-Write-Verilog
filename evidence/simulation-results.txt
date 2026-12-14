@@ -1,0 +1,13 @@
+PS C:\Users\annav\OneDrive\Desktop\SWYNEX_VLSI_Task02> vvp simulation/controller_sim
+Digital Controller Simulation Started
+PASS: reset=0 enable=1 A=1 B=1 Y=1
+PASS: reset=1 enable=1 A=1 B=1 Y=0
+PASS: reset=0 enable=0 A=1 B=1 Y=0
+PASS: reset=0 enable=1 A=0 B=1 Y=0
+PASS: reset=0 enable=1 A=1 B=0 Y=0
+--------------------------------
+Total Passed: 5
+Total Failed: 0
+--------------------------------
+SIMULATION PASSED
+testbench/digital_controller_tb.v:81: $finish called at 50000 (1ps)

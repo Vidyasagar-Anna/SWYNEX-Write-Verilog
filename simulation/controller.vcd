@@ -1,0 +1,77 @@
+$date
+	Mon Dec 14 19:06:08 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module digital_controller_tb $end
+$var wire 1 ! expected_output $end
+$var reg 1 " enable $end
+$var reg 1 # input_a $end
+$var reg 1 $ input_b $end
+$var reg 1 % reset $end
+$var integer 32 & failed [31:0] $end
+$var integer 32 ' passed [31:0] $end
+$scope module dut $end
+$var wire 1 " enable $end
+$var wire 1 ! expected_output $end
+$var wire 1 # input_a $end
+$var wire 1 $ input_b $end
+$var wire 1 % reset $end
+$upscope $end
+$scope task check_case $end
+$var reg 1 ( a $end
+$var reg 1 ) b $end
+$var reg 1 * e $end
+$var reg 1 + expected $end
+$var reg 1 , r $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0,
+1+
+1*
+1)
+1(
+b0 '
+b0 &
+0%
+1$
+1#
+1"
+1!
+$end
+#10000
+0!
+1%
+0+
+1,
+b1 '
+#20000
+0"
+0%
+0*
+0,
+b10 '
+#30000
+0#
+1"
+0(
+1*
+b11 '
+#40000
+0$
+1#
+0)
+1(
+b100 '
+#50000
+b101 '

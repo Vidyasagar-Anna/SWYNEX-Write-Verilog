@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,Supplied dataset record T08
+T02,Missing or empty input,REJECT_MISSING_INPUT,REJECT_MISSING_INPUT,PASS,Synthetic example: input_a is empty
+T03,Constraint violation,REJECT_INVALID_INPUT,REJECT_INVALID_INPUT,PASS,Synthetic example: reset=2

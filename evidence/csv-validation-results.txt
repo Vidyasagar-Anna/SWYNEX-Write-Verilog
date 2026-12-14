@@ -1,0 +1,10 @@
+
+TASK 02 CSV VALIDATION RESULTS
+--------------------------------
+T01: Normal input | Expected=1 | Observed=1 | PASS
+T02: Missing or empty input | Expected=REJECT_MISSING_INPUT | Observed=REJECT_MISSING_INPUT | PASS
+T03: Constraint violation | Expected=REJECT_INVALID_INPUT | Observed=REJECT_INVALID_INPUT | PASS
+--------------------------------
+Total Passed: 3
+Total Failed: 0
+CSV VALIDATION PASSED
